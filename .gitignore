@@ -1,0 +1,15 @@
+# Local dataset archives and generated data
+*.zip
+recortes_96/
+particions_escacs.csv
+
+# Model checkpoints and training output
+*.keras
+*.h5
+checkpoints/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
